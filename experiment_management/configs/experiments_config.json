@@ -1,0 +1,163 @@
+{
+  "dataset": "ade20k",
+  "model": "segformer_b1",
+  "experiments": {
+    "baseline": {
+      "name": "baseline",
+      "description": "基准模型训练",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.py",
+      "work_dir": "work_dirs/ade20k_baseline_lr0.00006_embed256_drop0.1_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1"
+      }
+    },
+    "lr_exp1": {
+      "name": "lr_experiment1",
+      "description": "学习率实验1 - lr=0.0001",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.lr_exp1.py",
+      "work_dir": "work_dirs/ade20k_lr_exp1_lr0.0001_segformer_b1",
+      "params": {
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1"
+      }
+    },
+    "lr_exp2": {
+      "name": "lr_experiment2",
+      "description": "学习率实验2 - lr=0.00003",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.lr_exp2.py",
+      "work_dir": "work_dirs/ade20k_lr_exp2_lr0.00003_segformer_b1",
+      "params": {
+        "lr": 0.00003,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1"
+      }
+    },
+    "decoder_embed_exp1": {
+      "name": "decoder_embed_experiment1",
+      "description": "Decoder嵌入维度实验1 - embed_dim=128",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.decoder_embed_exp1.py",
+      "work_dir": "work_dirs/ade20k_decoder_embed_exp1_dim128_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 128,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "128",
+        "dropout_ratio": "0.1"
+      }
+    },
+    "decoder_embed_exp2": {
+      "name": "decoder_embed_experiment2",
+      "description": "Decoder嵌入维度实验2 - embed_dim=512",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.decoder_embed_exp2.py",
+      "work_dir": "work_dirs/ade20k_decoder_embed_exp2_dim512_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 512,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "512",
+        "dropout_ratio": "0.1"
+      }
+    },
+    "dropout_exp1": {
+      "name": "dropout_experiment1",
+      "description": "Dropout实验1 - dropout=0.2",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.dropout_exp1.py",
+      "work_dir": "work_dirs/ade20k_dropout_exp1_drop0.2_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.2,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.2"
+      }
+    },
+    "dropout_exp2": {
+      "name": "dropout_experiment2",
+      "description": "Dropout实验2 - dropout=0.05",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.dropout_exp2.py",
+      "work_dir": "work_dirs/ade20k_dropout_exp2_drop0.05_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.05,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.05"
+      }
+    },
+    "ablation_exp1": {
+      "name": "ablation_experiment1",
+      "description": "关键组件消融实验1 - 移除dropout (dropout_ratio=0.0)",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.ablation_exp1.py",
+      "work_dir": "work_dirs/ade20k_ablation_exp1_lr0.0001_embed256_drop0.0_segformer_b1",
+      "params": {
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.0,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.0",
+        "ablation_note": "消融：移除dropout (dropout_ratio=0.0)"
+      }
+    },
+    "ablation_exp2": {
+      "name": "ablation_experiment2",
+      "description": "关键组件消融实验2 - 降低decoder channels (channels=64)",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.ade.160k.ablation_exp2.py",
+      "work_dir": "work_dirs/ade20k_ablation_exp2_lr0.0001_embed256_drop0.1_segformer_b1",
+      "params": {
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1",
+        "decoder_channels": "64",
+        "ablation_note": "消融：降低decoder channels从128到64"
+      }
+    }
+  }
+}
+

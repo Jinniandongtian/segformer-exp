@@ -1,0 +1,25 @@
+{
+  "experiment_name": "coco2017_ablation_experiment2",
+  "dataset": "coco2017",
+  "work_dir": "work_dirs/coco2017_ablation_exp2_lr0.00006_embed256_drop0.0_segformer_b1",
+  "save_time": "2025-11-06 22:21:41",
+  "parameters": {
+    "learning_rate": 6e-05,
+    "decoder_embed_dim": 256,
+    "dropout_ratio": 0.0
+  },
+  "checkpoints": [
+    "iter_144000.pth",
+    "iter_148000.pth"
+  ],
+  "training_iterations": null,
+  "final_loss": null,
+  "final_accuracy": null,
+  "evaluation": {
+    "mIoU": 1.28,
+    "mAcc": 3.58,
+    "aAcc": 19.72,
+    "note": "\u8bc4\u4f30\u57fa\u4e8eiter_148000\u68c0\u67e5\u70b9"
+  },
+  "training_status": "\u8bad\u7ec3\u5230iter_148000 (92.5%), \u7ee7\u7eed\u8bad\u7ec3\u9047\u5230CUDA\u5185\u5b58\u9519\u8bef"
+}

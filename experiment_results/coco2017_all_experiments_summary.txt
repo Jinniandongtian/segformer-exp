@@ -1,0 +1,96 @@
+================================================================================
+SegFormer COCO2017 所有实验结果汇总
+================================================================================
+生成时间: 2025-11-06 22:53:53
+
+
+================================================================================
+基准实验 (Baseline)
+================================================================================
+
+实验: coco2017_coco2017_baseline_lr6e-05_embed256_drop0.1_segformer_b1
+  数据集: coco2017
+  学习率: 6e-05
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.0853
+  最终准确率: 19.71
+  评估 mIoU: 1.98
+  评估 mAcc: 3.84
+  评估 aAcc: 17.73
+  结果目录: experiment_results/coco2017_coco2017_baseline_lr6e-05_embed256_drop0.1_segformer_b1
+
+
+================================================================================
+学习率调优实验 (Learning Rate Experiments)
+================================================================================
+
+实验: coco2017_coco2017_lr_experiment2_lr3e-05_embed256_drop0.1_segformer_b1
+  数据集: coco2017
+  学习率: 3e-05
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.5587
+  最终准确率: 24.0018
+  评估 mIoU: 4.17
+  评估 mAcc: 7.56
+  评估 aAcc: 30.07
+  结果目录: experiment_results/coco2017_coco2017_lr_experiment2_lr3e-05_embed256_drop0.1_segformer_b1
+
+实验: coco2017_coco2017_lr_experiment1_lr0.0001_embed256_drop0.1_segformer_b1
+  数据集: coco2017
+  学习率: 0.0001
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.5332
+  最终准确率: 23.564
+  评估 mIoU: 3.17
+  评估 mAcc: 5.67
+  评估 aAcc: 26.6
+  结果目录: experiment_results/coco2017_coco2017_lr_experiment1_lr0.0001_embed256_drop0.1_segformer_b1
+
+
+================================================================================
+消融实验 (Ablation Studies)
+================================================================================
+
+实验: coco2017_coco2017_ablation_experiment1_lr6e-05_embed128_drop0.1_segformer_b1
+  数据集: coco2017
+  学习率: 6e-05
+  Decoder Embed Dim: 128
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.3362
+  最终准确率: 20.3871
+  评估 mIoU: 4.36
+  评估 mAcc: 7.31
+  评估 aAcc: 29.78
+  结果目录: experiment_results/coco2017_coco2017_ablation_experiment1_lr6e-05_embed128_drop0.1_segformer_b1
+
+实验: coco2017_coco2017_ablation_experiment2_lr6e-05_embed256_drop0.0_segformer_b1
+  数据集: coco2017
+  学习率: 6e-05
+  Decoder Embed Dim: 256
+  Dropout: 0.0
+  训练迭代: None
+  最终损失: None
+  最终准确率: None
+  评估 mIoU: 1.28
+  评估 mAcc: 3.58
+  评估 aAcc: 19.72
+  结果目录: experiment_results/coco2017_coco2017_ablation_experiment2_lr6e-05_embed256_drop0.0_segformer_b1
+
+
+================================================================================
+实验结果对比表
+================================================================================
+实验名称                                               学习率          mIoU       mAcc       aAcc      
+--------------------------------------------------------------------------------
+baseline_lr6e-05_embed256_drop0.1                  6e-05        1.98       3.84       17.73     
+lr_experiment1_lr0.0001_embed256_drop0.1           0.0001       3.17       5.67       26.6      
+lr_experiment2_lr3e-05_embed256_drop0.1            3e-05        4.17       7.56       30.07     
+ablation_experiment1_lr6e-05_embed128_drop0.1      6e-05        4.36       7.31       29.78     
+ablation_experiment2_lr6e-05_embed256_drop0.0      6e-05        1.28       3.58       19.72     

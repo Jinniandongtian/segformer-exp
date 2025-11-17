@@ -1,0 +1,19 @@
+{
+  "experiment_name": "baseline",
+  "dataset": "ade20k",
+  "work_dir": "work_dirs/ade20k_baseline_lr0.00006_embed256_drop0.1_segformer_b1",
+  "save_time": "2025-11-04 00:01:40",
+  "parameters": {
+    "learning_rate": 6e-05,
+    "decoder_embed_dim": 256,
+    "dropout_ratio": 0.1
+  },
+  "checkpoints": [
+    "iter_152000.pth",
+    "iter_156000.pth",
+    "iter_160000.pth"
+  ],
+  "training_iterations": 159950,
+  "final_loss": 1.2586,
+  "final_accuracy": 50.1803
+}

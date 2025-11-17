@@ -1,0 +1,28 @@
+{
+  "experiment_name": "lr_experiment2",
+  "dataset": "ade20k",
+  "work_dir": "work_dirs/ade20k_lr_exp2_lr0.00003_segformer_b1",
+  "save_time": "2025-11-04 18:39:00",
+  "parameters": {
+    "learning_rate": 3e-05,
+    "decoder_embed_dim": 256,
+    "dropout_ratio": 0.1
+  },
+  "checkpoints": [
+    "iter_116000.pth",
+    "iter_120000.pth",
+    "iter_124000.pth",
+    "iter_128000.pth",
+    "iter_132000.pth",
+    "iter_136000.pth",
+    "iter_140000.pth",
+    "iter_144000.pth",
+    "iter_148000.pth",
+    "iter_152000.pth",
+    "iter_156000.pth",
+    "iter_160000.pth"
+  ],
+  "training_iterations": 159950,
+  "final_loss": 1.2727,
+  "final_accuracy": 45.7871
+}

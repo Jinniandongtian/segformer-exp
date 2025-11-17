@@ -1,0 +1,611 @@
+{
+  "mIoU": 12.21,
+  "mAcc": 17.41,
+  "aAcc": 65.41,
+  "per_class": {
+    "wall": {
+      "IoU": 55.76,
+      "Acc": 79.32
+    },
+    "building": {
+      "IoU": 68.87,
+      "Acc": 88.89
+    },
+    "sky": {
+      "IoU": 91.08,
+      "Acc": 96.08
+    },
+    "floor": {
+      "IoU": 58.54,
+      "Acc": 80.23
+    },
+    "tree": {
+      "IoU": 58.78,
+      "Acc": 81.12
+    },
+    "ceiling": {
+      "IoU": 67.93,
+      "Acc": 85.18
+    },
+    "road": {
+      "IoU": 63.88,
+      "Acc": 84.11
+    },
+    "bed": {
+      "IoU": 50.74,
+      "Acc": 82.97
+    },
+    "windowpane": {
+      "IoU": 40.79,
+      "Acc": 63.36
+    },
+    "grass": {
+      "IoU": 57.3,
+      "Acc": 74.75
+    },
+    "cabinet": {
+      "IoU": 34.34,
+      "Acc": 55.38
+    },
+    "sidewalk": {
+      "IoU": 36.56,
+      "Acc": 50.45
+    },
+    "person": {
+      "IoU": 41.84,
+      "Acc": 70.3
+    },
+    "earth": {
+      "IoU": 20.77,
+      "Acc": 30.26
+    },
+    "door": {
+      "IoU": 3.57,
+      "Acc": 3.9
+    },
+    "table": {
+      "IoU": 14.74,
+      "Acc": 22.96
+    },
+    "mountain": {
+      "IoU": 32.95,
+      "Acc": 54.24
+    },
+    "plant": {
+      "IoU": 28.07,
+      "Acc": 34.99
+    },
+    "curtain": {
+      "IoU": 36.92,
+      "Acc": 55.07
+    },
+    "chair": {
+      "IoU": 22.55,
+      "Acc": 38.9
+    },
+    "car": {
+      "IoU": 48.42,
+      "Acc": 79.05
+    },
+    "water": {
+      "IoU": 24.55,
+      "Acc": 33.89
+    },
+    "painting": {
+      "IoU": 36.14,
+      "Acc": 50.92
+    },
+    "sofa": {
+      "IoU": 22.81,
+      "Acc": 34.77
+    },
+    "shelf": {
+      "IoU": 16.45,
+      "Acc": 29.07
+    },
+    "house": {
+      "IoU": 32.74,
+      "Acc": 45.75
+    },
+    "sea": {
+      "IoU": 34.74,
+      "Acc": 69.15
+    },
+    "mirror": {
+      "IoU": 1.9,
+      "Acc": 1.97
+    },
+    "rug": {
+      "IoU": 13.07,
+      "Acc": 14.23
+    },
+    "field": {
+      "IoU": 17.34,
+      "Acc": 39.64
+    },
+    "armchair": {
+      "IoU": 3.2,
+      "Acc": 4.03
+    },
+    "seat": {
+      "IoU": 14.42,
+      "Acc": 17.2
+    },
+    "fence": {
+      "IoU": 9.65,
+      "Acc": 10.71
+    },
+    "desk": {
+      "IoU": 4.67,
+      "Acc": 5.11
+    },
+    "rock": {
+      "IoU": 6.27,
+      "Acc": 8.8
+    },
+    "wardrobe": {
+      "IoU": 0.25,
+      "Acc": 0.25
+    },
+    "lamp": {
+      "IoU": 14.29,
+      "Acc": 18.27
+    },
+    "bathtub": {
+      "IoU": 23.54,
+      "Acc": 30.86
+    },
+    "railing": {
+      "IoU": 1.25,
+      "Acc": 1.27
+    },
+    "cushion": {
+      "IoU": 12.37,
+      "Acc": 18.93
+    },
+    "base": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "box": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "column": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "signboard": {
+      "IoU": 1.29,
+      "Acc": 1.31
+    },
+    "chest of drawers": {
+      "IoU": 13.73,
+      "Acc": 16.84
+    },
+    "counter": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "sand": {
+      "IoU": 18.23,
+      "Acc": 29.57
+    },
+    "sink": {
+      "IoU": 21.48,
+      "Acc": 33.7
+    },
+    "skyscraper": {
+      "IoU": 53.52,
+      "Acc": 80.3
+    },
+    "fireplace": {
+      "IoU": 22.2,
+      "Acc": 28.07
+    },
+    "refrigerator": {
+      "IoU": 2.12,
+      "Acc": 2.4
+    },
+    "grandstand": {
+      "IoU": 20.4,
+      "Acc": 38.29
+    },
+    "path": {
+      "IoU": 3.71,
+      "Acc": 4.07
+    },
+    "stairs": {
+      "IoU": 2.69,
+      "Acc": 2.87
+    },
+    "runway": {
+      "IoU": 46.52,
+      "Acc": 59.83
+    },
+    "case": {
+      "IoU": 9.54,
+      "Acc": 12.15
+    },
+    "pool table": {
+      "IoU": 30.14,
+      "Acc": 45.21
+    },
+    "pillow": {
+      "IoU": 15.07,
+      "Acc": 18.32
+    },
+    "screen door": {
+      "IoU": 0.18,
+      "Acc": 0.18
+    },
+    "stairway": {
+      "IoU": 7.45,
+      "Acc": 9.21
+    },
+    "river": {
+      "IoU": 5.59,
+      "Acc": 7.91
+    },
+    "bridge": {
+      "IoU": 0.23,
+      "Acc": 0.23
+    },
+    "bookcase": {
+      "IoU": 1.5,
+      "Acc": 1.67
+    },
+    "blind": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "coffee table": {
+      "IoU": 14.36,
+      "Acc": 17.52
+    },
+    "toilet": {
+      "IoU": 24.23,
+      "Acc": 49.43
+    },
+    "flower": {
+      "IoU": 15.81,
+      "Acc": 22.91
+    },
+    "book": {
+      "IoU": 9.29,
+      "Acc": 10.41
+    },
+    "hill": {
+      "IoU": 2.48,
+      "Acc": 2.58
+    },
+    "bench": {
+      "IoU": 5.43,
+      "Acc": 5.47
+    },
+    "countertop": {
+      "IoU": 2.2,
+      "Acc": 2.44
+    },
+    "stove": {
+      "IoU": 18.22,
+      "Acc": 28.87
+    },
+    "palm": {
+      "IoU": 2.14,
+      "Acc": 2.15
+    },
+    "kitchen island": {
+      "IoU": 4.34,
+      "Acc": 4.6
+    },
+    "computer": {
+      "IoU": 3.98,
+      "Acc": 4.27
+    },
+    "swivel chair": {
+      "IoU": 8.19,
+      "Acc": 10.98
+    },
+    "boat": {
+      "IoU": 0.75,
+      "Acc": 0.77
+    },
+    "bar": {
+      "IoU": 1.33,
+      "Acc": 1.35
+    },
+    "arcade machine": {
+      "IoU": 0.15,
+      "Acc": 0.16
+    },
+    "hovel": {
+      "IoU": 0.42,
+      "Acc": 0.46
+    },
+    "bus": {
+      "IoU": 0.12,
+      "Acc": 0.12
+    },
+    "towel": {
+      "IoU": 2.28,
+      "Acc": 2.3
+    },
+    "light": {
+      "IoU": 11.12,
+      "Acc": 11.88
+    },
+    "truck": {
+      "IoU": 0.03,
+      "Acc": 0.03
+    },
+    "tower": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "chandelier": {
+      "IoU": 25.26,
+      "Acc": 34.38
+    },
+    "awning": {
+      "IoU": 0.8,
+      "Acc": 0.81
+    },
+    "streetlight": {
+      "IoU": 0.01,
+      "Acc": 0.01
+    },
+    "booth": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "television receiver": {
+      "IoU": 15.31,
+      "Acc": 20.92
+    },
+    "airplane": {
+      "IoU": 15.16,
+      "Acc": 34.12
+    },
+    "dirt track": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "apparel": {
+      "IoU": 6.92,
+      "Acc": 8.53
+    },
+    "pole": {
+      "IoU": 1.26,
+      "Acc": 1.29
+    },
+    "land": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "bannister": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "escalator": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "ottoman": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "bottle": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "buffet": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "poster": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "stage": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "van": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "ship": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "fountain": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "conveyer belt": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "canopy": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "washer": {
+      "IoU": 0.01,
+      "Acc": 0.01
+    },
+    "plaything": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "swimming pool": {
+      "IoU": 5.8,
+      "Acc": 8.46
+    },
+    "stool": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "barrel": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "basket": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "waterfall": {
+      "IoU": 25.22,
+      "Acc": 50.48
+    },
+    "tent": {
+      "IoU": 5.1,
+      "Acc": 7.96
+    },
+    "bag": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "minibike": {
+      "IoU": 0.13,
+      "Acc": 0.13
+    },
+    "cradle": {
+      "IoU": 38.15,
+      "Acc": 54.18
+    },
+    "oven": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "ball": {
+      "IoU": 1.09,
+      "Acc": 3.12
+    },
+    "food": {
+      "IoU": 26.85,
+      "Acc": 30.01
+    },
+    "step": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "tank": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "trade name": {
+      "IoU": 1.17,
+      "Acc": 1.21
+    },
+    "microwave": {
+      "IoU": 9.5,
+      "Acc": 10.91
+    },
+    "pot": {
+      "IoU": 0.07,
+      "Acc": 0.07
+    },
+    "animal": {
+      "IoU": 0.05,
+      "Acc": 0.05
+    },
+    "bicycle": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "lake": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "dishwasher": {
+      "IoU": 3.92,
+      "Acc": 4.23
+    },
+    "screen": {
+      "IoU": 16.78,
+      "Acc": 16.82
+    },
+    "blanket": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "sculpture": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "hood": {
+      "IoU": 0.51,
+      "Acc": 0.52
+    },
+    "sconce": {
+      "IoU": 1.09,
+      "Acc": 1.09
+    },
+    "vase": {
+      "IoU": 1.05,
+      "Acc": 1.1
+    },
+    "traffic light": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "tray": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "ashcan": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "fan": {
+      "IoU": 3.44,
+      "Acc": 3.52
+    },
+    "pier": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "crt screen": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "plate": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "monitor": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "bulletin board": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "shower": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "radiator": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "glass": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "clock": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "flag": {
+      "IoU": 0.0,
+      "Acc": 0.0
+    },
+    "global": {
+      "IoU": 12.21,
+      "Acc": 17.41
+    }
+  }
+}

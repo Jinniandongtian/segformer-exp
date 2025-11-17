@@ -1,0 +1,96 @@
+================================================================================
+SegFormer ADE20K 所有实验结果汇总
+================================================================================
+生成时间: 2025-11-06 22:53:53
+
+
+================================================================================
+基准实验 (Baseline)
+================================================================================
+
+实验: ade20k_baseline_lr6e-05_embed256_drop0.1_segformer_b1
+  数据集: ade20k
+  学习率: 6e-05
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.2586
+  最终准确率: 50.1803
+  评估 mIoU: 12.46
+  评估 mAcc: 18.49
+  评估 aAcc: 64.85
+  结果目录: experiment_results/ade20k_baseline_lr6e-05_embed256_drop0.1_segformer_b1
+
+
+================================================================================
+学习率调优实验 (Learning Rate Experiments)
+================================================================================
+
+实验: ade20k_lr_experiment2_lr3e-05_embed256_drop0.1_segformer_b1
+  数据集: ade20k
+  学习率: 3e-05
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.2727
+  最终准确率: 45.7871
+  评估 mIoU: 11.13
+  评估 mAcc: 16.28
+  评估 aAcc: 63.17
+  结果目录: experiment_results/ade20k_lr_experiment2_lr3e-05_embed256_drop0.1_segformer_b1
+
+实验: ade20k_lr_experiment1_lr0.0001_embed256_drop0.1_segformer_b1
+  数据集: ade20k
+  学习率: 0.0001
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 153800
+  最终损失: 1.175
+  最终准确率: 51.8059
+  评估 mIoU: 12.21
+  评估 mAcc: 17.41
+  评估 aAcc: 65.41
+  结果目录: experiment_results/ade20k_lr_experiment1_lr0.0001_embed256_drop0.1_segformer_b1
+
+
+================================================================================
+消融实验 (Ablation Studies)
+================================================================================
+
+实验: ade20k_ablation_experiment1_lr0.0001_embed256_drop0.0_segformer_b1
+  数据集: ade20k
+  学习率: 0.0001
+  Decoder Embed Dim: 256
+  Dropout: 0.0
+  训练迭代: 159950
+  最终损失: 1.1924
+  最终准确率: 53.8861
+  评估 mIoU: 13.08
+  评估 mAcc: 19.71
+  评估 aAcc: 64.36
+  结果目录: experiment_results/ade20k_ablation_experiment1_lr0.0001_embed256_drop0.0_segformer_b1
+
+实验: ade20k_ablation_experiment2_lr0.0001_embed256_drop0.1_segformer_b1
+  数据集: ade20k
+  学习率: 0.0001
+  Decoder Embed Dim: 256
+  Dropout: 0.1
+  训练迭代: 159950
+  最终损失: 1.3366
+  最终准确率: 48.3492
+  评估 mIoU: 11.57
+  评估 mAcc: 17.03
+  评估 aAcc: 64.51
+  结果目录: experiment_results/ade20k_ablation_experiment2_lr0.0001_embed256_drop0.1_segformer_b1
+
+
+================================================================================
+实验结果对比表
+================================================================================
+实验名称                                               学习率          mIoU       mAcc       aAcc      
+--------------------------------------------------------------------------------
+baseline_lr6e-05_embed256_drop0.1                  6e-05        12.46      18.49      64.85     
+lr_experiment2_lr3e-05_embed256_drop0.1            3e-05        11.13      16.28      63.17     
+lr_experiment1_lr0.0001_embed256_drop0.1           0.0001       12.21      17.41      65.41     
+ablation_experiment1_lr0.0001_embed256_drop0.0     0.0001       13.08      19.71      64.36     
+ablation_experiment2_lr0.0001_embed256_drop0.1     0.0001       11.57      17.03      64.51     

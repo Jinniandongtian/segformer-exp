@@ -1,0 +1,97 @@
+{
+  "dataset": "coco2017",
+  "model": "segformer_b1",
+  "experiments": {
+    "baseline": {
+      "name": "coco2017_baseline",
+      "description": "COCO2017基准模型训练",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.cocostuff2017.160k.py",
+      "work_dir": "work_dirs/coco2017_baseline_lr0.00006_embed256_drop0.1_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1",
+        "ablation_note": "完整模型，无消融"
+      }
+    },
+    "lr_exp1": {
+      "name": "coco2017_lr_experiment1",
+      "description": "COCO2017学习率实验1 - lr=0.0001",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.cocostuff2017.160k.lr_exp1.py",
+      "work_dir": "work_dirs/coco2017_lr_exp1_lr0.0001_embed256_drop0.1_segformer_b1",
+      "params": {
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1",
+        "ablation_note": "超参数调整：学习率=0.0001"
+      }
+    },
+    "lr_exp2": {
+      "name": "coco2017_lr_experiment2",
+      "description": "COCO2017学习率实验2 - lr=0.00003",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.cocostuff2017.160k.lr_exp2.py",
+      "work_dir": "work_dirs/coco2017_lr_exp2_lr0.00003_embed256_drop0.1_segformer_b1",
+      "params": {
+        "lr": 0.00003,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.1",
+        "ablation_note": "超参数调整：学习率=0.00003"
+      }
+    },
+    "ablation_exp1": {
+      "name": "coco2017_ablation_experiment1",
+      "description": "COCO2017消融实验1 - decoder_embed_dim=128 (降低decoder容量)",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.cocostuff2017.160k.ablation_exp1.py",
+      "work_dir": "work_dirs/coco2017_ablation_exp1_lr0.00006_embed128_drop0.1_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 128,
+        "dropout_ratio": 0.1,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "128",
+        "dropout_ratio": "0.1",
+        "ablation_note": "消融：decoder_embed_dim从256降至128"
+      }
+    },
+    "ablation_exp2": {
+      "name": "coco2017_ablation_experiment2",
+      "description": "COCO2017消融实验2 - dropout_ratio=0.0 (移除dropout)",
+      "config": "local_configs/segformer/B1/segformer.b1.512x512.cocostuff2017.160k.ablation_exp2.py",
+      "work_dir": "work_dirs/coco2017_ablation_exp2_lr0.00006_embed256_drop0.0_segformer_b1",
+      "params": {
+        "lr": 0.00006,
+        "weight_decay": 0.01,
+        "decoder_embed_dim": 256,
+        "dropout_ratio": 0.0,
+        "batch_size": 2
+      },
+      "ablation_components": {
+        "decoder_embed_dim": "256",
+        "dropout_ratio": "0.0",
+        "ablation_note": "消融：移除dropout (dropout_ratio=0.0)"
+      }
+    }
+  }
+}
+
